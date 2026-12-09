@@ -3,7 +3,7 @@
 # Auto-updated by GitHub Actions (see .github/workflows/opencode2-bin.yml)
 
 pkgname=opencode2-bin
-pkgver=2.4.6
+pkgver=2.5.0
 pkgrel=1
 pkgdesc='The AI coding agent built for the terminal.'
 arch=('aarch64' 'x86_64')
@@ -27,9 +27,9 @@ _npmver="${pkgver//_/-}"
 # entries below (hex sha512, derived from the npm `dist.integrity` field).
 # Everything else here is static — do not hand-merge this file from a template.
 source_x86_64=("${pkgname}_${pkgver}_x86_64.tgz::https://registry.npmjs.org/@opencode/cli-linux-x64/-/cli-linux-x64-${_npmver}.tgz")
-sha512sums_x86_64=('c93808855579d8d0206db45067ea7f63b9e11885cbbaa2505e313a2e95578e597bed8b2315da4eaf1d705d61dfb305e86479f0a58e0c10a7f92b3e34781054ea')
+sha512sums_x86_64=('6290e77dda131c6a98d0623370de540bd14b480b8bab84c65bab61779dc46f743f5d6da7c01dd4eeac658ad8f11470dd062d6a8e914698326173b60e22c66963')
 source_aarch64=("${pkgname}_${pkgver}_aarch64.tgz::https://registry.npmjs.org/@opencode/cli-linux-arm64/-/cli-linux-arm64-${_npmver}.tgz")
-sha512sums_aarch64=('7048bff207dc600b9804d7d67ef8417e3bf7edf81da4de2b0c43fec7c417b7c39a4901226c9b089de51552dce2dc1abf279ddf018fa475a3671b0bd5daecfde1')
+sha512sums_aarch64=('fb3e8cb4c9f0332e7177f2a3eeeb1db05390542e1386e701c23ebddbc227da67d0ea2a093d6064e602c4ee6e7559fcf51b5ba1a34d1453548d38e8744728b3ef')
 
 package() {
   # 2.0.x renamed the shipped binary bin/opencode2 -> bin/opencode. We still
