@@ -1,6 +1,6 @@
 pkgbase = opencode2-bin
 	pkgdesc = The AI coding agent built for the terminal.
-	pkgver = 2.6.5
+	pkgver = 2.6.6
 	pkgrel = 1
 	url = https://opencode.ai
 	arch = aarch64
@@ -11,9 +11,9 @@ pkgbase = opencode2-bin
 	conflicts = opencode2
 	options = !debug
 	options = !strip
-	source_aarch64 = opencode2-bin_2.6.5_aarch64.tgz::https://registry.npmjs.org/@opencode/cli-linux-arm64/-/cli-linux-arm64-2.6.5.tgz
-	sha512sums_aarch64 = 26cd0ff050b3f99dbb2d647149c9ee5a85ef7c5fb84428f4645dfa3e55cb7b17b17d2bc3f176993c151f3bee746c5e9d5b7f3711d95cbcd74a0937b508394b84
-	source_x86_64 = opencode2-bin_2.6.5_x86_64.tgz::https://registry.npmjs.org/@opencode/cli-linux-x64/-/cli-linux-x64-2.6.5.tgz
-	sha512sums_x86_64 = e41b09907b31286f24351bdceafb4d2c06f5ab9118b4941b44a0bb5da493a6e56698a83cfbcc53c8193f9035e73a81447758a1ca7df84b4da64605b39a09fdc6
+	source_aarch64 = opencode2-bin_2.6.6_aarch64.tgz::https://registry.npmjs.org/@opencode/cli-linux-arm64/-/cli-linux-arm64-2.6.6.tgz
+	sha512sums_aarch64 = 7d156334c797af6c1629acbdd196f7d450194264dac0cdc8cf07778ce300fc5076705d73a9f1ddf5271a0bab9d7e86b2d9dad4c45857a871b38f8cbb3fb39cad
+	source_x86_64 = opencode2-bin_2.6.6_x86_64.tgz::https://registry.npmjs.org/@opencode/cli-linux-x64/-/cli-linux-x64-2.6.6.tgz
+	sha512sums_x86_64 = 1dfee47e41065560780d544d62856e1afea41995ce7919b2790404a11242d58f2e706af18e5add220e531fca2f4a78ead6fff2dcf046de542896f30d6f2563c0
 
 pkgname = opencode2-bin
