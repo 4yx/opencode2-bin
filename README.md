@@ -4,6 +4,8 @@ AUR package repo for `opencode2-bin` (originally [bermudi/aur-packages](https://
 The repo root is the package directory, and is the source of truth for its `PKGBUILD`, `.SRCINFO`, and auxiliary files.
 GitHub Actions keep the AUR in sync.
 
+The package exists solely to allow OpenCode CLI V1 and V2 installations to coexist with each other, by renaming OpenCode V2's `opencode` binary to `opencode2`. Its current maintainer [(@4yx)](https://github.com/4yx) is aware that this is a configuration not supported by Anomaly (OpenCode's authors), and an arrangement which may stop working at any time.
+
 ## Layout
 
 ```
